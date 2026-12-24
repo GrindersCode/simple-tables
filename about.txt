@@ -1,0 +1,2 @@
+Simple Tables lines up your table windows on a Windows PC.
+The finished app is under Releases. It keeps itself up to date.
